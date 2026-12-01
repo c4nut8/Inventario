@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Inventario Patrimonial</title>
+  <meta name="description" content="Verificación y actualización de inventario patrimonial con escaneo de etiquetas. Funciona sin conexión.">
+  <meta name="theme-color" content="#0e5c8a">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="top">
+    <div class="top-in">
+      <div class="brand">
+        <img src="icons/icon-192.png" alt="" width="34" height="34">
+        <div><b>Inventario Patrimonial</b><small id="hdr-ent"></small></div>
+      </div>
+      <span id="demo-flag" class="demo-flag" hidden>DEMO</span>
+      <span id="offline" class="demo-flag off" hidden>Sin conexión</span>
+    </div>
+    <nav id="nav" class="nav" aria-label="Secciones"></nav>
+  </header>
+
+  <main id="view" class="view" aria-live="polite"></main>
+
+  <div id="modal"></div>
+  <div id="toast" class="toast" role="status"></div>
+  <div id="print-area"></div>
+
+  <script src="vendor/html5-qrcode.min.js"></script>
+  <script src="vendor/xlsx.mini.min.js"></script>
+  <script src="vendor/qrcode.js"></script>
+  <script src="js/db.js"></script>
+  <script src="js/demo.js"></script>
+  <script src="js/logic.js"></script>
+  <script src="js/ui.js"></script>
+</body>
+</html>
